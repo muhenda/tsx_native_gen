@@ -23,4 +23,4 @@ This is a truthful status ledger for the current compiler revision.
 - No end-to-end generated Android Gradle build or screenshot comparison has been run in this environment.
 
 ## Verification status
-The source ZIP was inspected and updated. A Rust toolchain (`cargo`) is not available in this execution environment, so compilation and Rust tests could not be run here. Run `cargo test` and `cargo build --release` on the Windows development machine before relying on the generated project.
+The source code was inspected and updated. A Rust toolchain (`cargo`) is not available in this execution environment, so compilation and Rust tests could not be run here. Run `cargo test` and `cargo build --release` on the Windows development machine before relying on the generated project.
