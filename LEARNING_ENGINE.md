@@ -2,7 +2,7 @@
 
 The existing `record_learned_rules` routine uses heuristics to catalog unknown tags and classes. Those records are not proof that a translation works. The future learning engine must separate **observed tokens**, **candidate translations**, and **verified rules**.
 
-## Required workflow
+## Required workflows
 
 1. Detect an unsupported construct and capture its source location, framework/version hints and a minimal reproducible fixture.
 2. Search authoritative documentation first (React, Next.js, Tailwind, MDN and Android/Jetpack Compose). AI may propose a mapping but cannot be the sole source of truth.
