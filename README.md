@@ -1,4 +1,12 @@
-# TSX Native Generator
+﻿# TSX Native Generator
+
+## Download & Run (No Rust Required)
+
+Get the latest archive for your OS from the [GitHub Releases](https://github.com/muhenda/tsx_native_gen/releases) page:
+
+- **Windows (x64):** Extract `tsx_native_gen-windows-x64.zip` and run `.\tsx_native_gen.exe --help` in PowerShell.
+- **Linux (x64):** Run `tar -xzf tsx_native_gen-linux-x64.tar.gz && chmod +x tsx_native_gen && ./tsx_native_gen --help`.
+- **macOS (Apple Silicon / Intel):** Extract your `.tar.gz` archive, run `chmod +x tsx_native_gen`, and run `./tsx_native_gen --help`.
 
 Rust-based TSX parser and Kotlin/Jetpack Compose project generator.
 
@@ -77,3 +85,4 @@ This revision adds a first connected state/event path, not full React compatibil
 - The parser still needs component-scope analysis, typed expression IR, controlled input bindings, correct conditional/list lowering, dependency resolution and comprehensive diagnostics.
 
 See `IMPLEMENTATION_STATUS.md` and `LEARNING_ENGINE.md` for the remaining roadmap and the required verification rules.
+
