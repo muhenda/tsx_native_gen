@@ -1,0 +1,5 @@
+package appicons
+
+object AppIcons {
+
+}
