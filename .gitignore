@@ -1,1 +1,7 @@
 /target
+target/
+out/
+*.jks
+*.keystore
+local.properties
+.env
